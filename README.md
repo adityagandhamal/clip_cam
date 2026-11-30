@@ -1,6 +1,6 @@
 # CLIPcam
 
-CLIPcam (`clip_cam`) is a Python package for visualizing **the image-prompt feature matching** in ViT-based CLIP models, highlighting the alignment between image features and textual prompts. It allows you to visualize how CLIP interprets the relationship between an image and a text description, providing insights into its attention patterns.
+CLIPcam (`clip_cam`) is a Python package for visualizing **the image-prompt feature alignment** in ViT-based CLIP models, highlighting the alignment between image features and textual prompts. It allows you to visualize how CLIP interprets the relationship between an image and a text description, providing insights into its attention patterns.
 
 ## 🚀 Features
 
